@@ -1,0 +1,21 @@
+export PATH="$HOME/bin:/usr/local/sbin:$PATH"
+export LS_COLORS="$(vivid generate molokai)"
+
+# This loads homebrew
+export PATH="/opt/homebrew/bin:/opt/homebrew/sbin:$PATH"
+
+# This loads GNU commands
+export PATH="/opt/homebrew/opt/gawk/libexec/gnubin:$PATH"
+export PATH="/opt/homebrew/opt/grep/libexec/gnubin:$PATH"
+export PATH="/opt/homebrew/opt/gnu-sed/libexec/gnubin:$PATH"
+export PATH="/opt/homebrew/opt/gnu-which/libexec/gnubin:$PATH"
+eval "$(starship init bash)"
+
+# This loads zoxide
+eval "$(zoxide init bash)"
+
+# This sets uv python in path
+export PATH="/Users/rwideman/.local/bin:$PATH"
+
+# This loads fnm
+eval "$(fnm env --use-on-cd --shell bash)"
