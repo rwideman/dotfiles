@@ -1,0 +1,8 @@
+# This loads dot files: .path, .bash_prompt, .exports, .extra, .functions, .bashrc, .aliases
+for file in ~/.{bash_prompt,bashrc,aliases}; do
+  [ -r "$file" ] && [ -f "$file" ] && source "$file";
+done;
+unset file;
+
+# uv
+#export PATH="/Users/rwideman/.local/bin:$PATH"

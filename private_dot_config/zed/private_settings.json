@@ -1,0 +1,81 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "prettier": {
+    "allowed": true
+  },
+  "minimap": {
+    "show": "always"
+  },
+  "language_models": {
+    "anthropic_compatible": {
+      "ant": {
+        "api_url": "https://api.anthropic.com",
+        "available_models": [
+          {
+            "name": "claude-sonnet-5-5",
+            "max_tokens": 200000,
+            "max_output_tokens": 32000,
+            "extra_beta_headers": [],
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "prompt_caching": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "icon_theme": "VSCode Icons for Zed (Dark NestJS)",
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "cli_default_open_behavior": "new_window",
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "base_keymap": "SublimeText",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "JetBrains Islands Dark",
+  },
+  "feature_flags": {
+    "notebooks": "true",
+    "tabular-data-preview": "true"
+  },
+  "languages": {
+      "JavaScript": {
+        "format_on_save": "on",
+        "formatter": "prettier",
+        "tab_size": 4
+      },
+      "Python": {
+        "language_servers": [
+          // Enable ty, disable basedpyright, and enable all other
+          // language servers that are enabled by default (e.g. ruff).
+          "ty", "!basedpyright", "..."
+        ]
+      }
+    }
+}

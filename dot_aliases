@@ -1,0 +1,108 @@
+#!/bin/bash
+
+alias ..='cd ..'
+alias ...='cd ../../'
+alias ....='cd ../../../'
+alias .....='cd ../../../../'
+
+alias act='source .venv/bin/activate'
+alias dact='deactivate'
+alias ag='alias | grep'
+
+alias b='brew'
+alias ba='brew autoremove'
+alias bcd='brew cleanup && brew doctor'
+alias bi='brew install'
+alias bl='brew list'
+alias blg='brew list | grep'
+alias blp='brew list --pinned'
+alias bo='brew outdated'
+alias bsl='brew services list'
+alias bu='brew update && brew outdated'
+alias bug='brew upgrade'
+
+alias c='clear'
+
+alias code='codium .'
+alias cpath='pwd | pbcopy'
+
+alias diff='colordiff'
+
+alias egrep='grep -E --color=auto'
+alias fdns='sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder'
+alias ff='fastfetch'
+alias fgrep='grep -F --color=auto'
+alias grep='grep --color=auto'
+
+alias g='git'
+alias ga='git add'
+alias gb='git branch'
+alias gc='git clone'
+alias gcb='git checkout -b'
+alias gcm='git commit -m'
+alias gco='git checkout'
+alias gd='git diff'
+alias gf='git fetch'
+alias gfo='git fetch origin'
+alias gp='git push'
+alias gpull='git pull'
+alias gst='git status'
+
+
+alias h='history'
+alias hg='history | grep'
+
+
+alias j='jobs -l'
+
+alias ll='gls -Alh --color=auto'
+alias lld="gls -FlA | grep :*/"			# order by date
+alias lle="gls -FlA | grep *"
+alias ls='gls --color=auto'
+alias lsod="gls -FlAtr"					# order by date
+alias lsne='gls -Fla | egrep -v ".|/"'	# only file without an extension
+
+#alias mystart='brew services start mysql@8.4'
+#alias mystop='brew services stop mysql@8.4'
+#alias nf='$HOME/bin/new.py'
+alias nowdate='date +"%d-%m-%Y"'
+alias now='date +"%T"'
+
+
+#alias ni="npm init"
+#alias nid="npm i -D "
+#alias nid='npm i -f'
+#alias nig="npm i -g "
+#alias nis="npm i -S "
+#alias nl="npm list"
+#alias nls="npm ls --depth=0"
+#alias no="npm outdated"
+#alias np="npm publish"
+#alias nr="npm run"
+#alias nrb="npm run build"
+#alias nrd="npm run dev"
+#alias ns="npm search"
+#alias nst="npm start"
+#alias nt="npm test"
+#alias nu="npm update"
+#alias nv="npm -v"
+
+alias path='echo -e ${PATH//:/\\n}'
+alias ports='netstat -tulanp'
+alias fastping='ping -c 100 -s.2'
+
+#alias piup='pip install --upgrade pip'
+#alias pfg="pip freeze | grep"
+#alias pi="pip install"
+#alias piu="pip install --upgrade"
+#alias plo="pip list -o"
+#alias pu="pip uninstall"
+
+#alias pmr='python manage.py runserver'
+
+alias sal='source ~/.aliases'
+alias sbl='subl ~/.aliases'
+#alias sgc='subl $HOME/Library/Application\ Support/com.mitchellh.ghostty/config'
+alias val='vi ~/.aliases'
+#alias sd='ssh rwdell'
+#alias sg='ssh rwgame'
